@@ -1,0 +1,36 @@
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Nativos / Chaves
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro e logs
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.pem
+
+# Variáveis de ambiente locais
+.env
+.env*.local
+
+# Pastas nativas geradas
+/ios
+/android
