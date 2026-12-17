@@ -25,5 +25,9 @@
     "react-native-screens": "~4.26.0",
     "react-native-web": "^0.21.4"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@types/react": "~19.2.4",
+    "typescript": "~6.0.3"
+  }
 }
